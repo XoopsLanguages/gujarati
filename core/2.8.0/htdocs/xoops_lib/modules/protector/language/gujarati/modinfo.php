@@ -124,4 +124,7 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', 'વિહંગાવલોકન');
     define($constpref . '_BANIP_TIME0DSC', 'સ્વચાલિત IP પ્રતિબંધો માટે સેકન્ડમાં સસ્પેન્શન સમય');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'XML-RPC અને XOOPS 2.0.9.2 ની નબળાઈઓ');
 }

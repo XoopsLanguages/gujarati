@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'પહોળાઈ:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'ઊંચાઈ:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki લિંક');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki પૃષ્ઠ:');
+
+// ---- scaffolded for [gujarati] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 ઓડિયો');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'છબી અપલોડ કરી શકાઈ નથી:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'છબી આ છબી શ્રેણી દ્વારા માન્ય કદ કરતાં મોટી છે.');
