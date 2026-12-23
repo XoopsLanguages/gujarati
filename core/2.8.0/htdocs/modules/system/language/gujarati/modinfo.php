@@ -95,4 +95,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'સાઇટ નેવિગેશન �
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'ભાષાઓનું સંચાલન સક્ષમ કરો');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'લોકેલ રજિસ્ટ્રી, ભાષા પેક, હેલ્થ ચેક અને સાઇટના અનુવાદ ઓવરરાઇડનું સંચાલન કરો.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'બ્રાઉઝરની ભાષામાં શરૂ કરો');
 define('_MI_SYSTEM_BNAME14', 'ભાષા પસંદગી');

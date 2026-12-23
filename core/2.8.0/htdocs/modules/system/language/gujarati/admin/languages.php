@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'ધ્વજ (વૈકલ્પિક)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'સ્વચાલિત ધ્વજ (ભાષા પર આધારિત)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'ધ્વજ આપમેળે સોંપવામાં આવે છે. તેને ઓવરરાઇડ કરવા માટે છબીઓ/ધ્વજમાંથી સ્થાનિક PNG પસંદ કરો અથવા સ્વચાલિત પસંદગી પુનઃસ્થાપિત કરવા માટે ફાઇલનામ સાફ કરો.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'ધ્વજ આપમેળે સોંપાય છે. images/flags માંથી બીજો પસંદ કરો, અથવા પાછા જવા માટે સ્વચાલિત ધ્વજ પસંદ કરો.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'પરિણામો ડાઉનલોડ કરો');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'ડાઉનલોડ અને ઇન્સ્ટોલ કર્યું');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ઝીપ બ્રાઉઝર પર મોકલવામાં આવ્યું (ઇન્સ્ટોલ કરેલ નથી)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d સ્ત્રોત ફાઇ�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'કોડ પૂર્વાવલોકન');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'ભાષાના નામ અથવા કોડ દ્વારા ફિલ્ટર કરો');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'પસંદ કરેલ (છુપી પંક્તિઓ સહિત):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'નવા મુલાકાતીઓને તેમના બ્રાઉઝરની ભાષા બતાવો, જો તે અહીં સક્ષમ હોય');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'અન્યથા નવા મુલાકાતીઓ ડિફૉલ્ટ ભાષા જુએ છે. ભાષા બ્લોક અને વપરાશકર્તા પ્રોફાઇલની ભાષાને હંમેશા અગ્રતા મળે છે.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'અનુવાદ કેશ સાફ કરો');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'મેન્યુઅલ સંપાદનો પછી અનુવાદો તાજું કરો. તમામ રેન્ડર કરેલ સ્માર્ટી આઉટપુટ કેશ પણ સાફ કરે છે.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'અનુવાદ અને રેન્ડર કરેલ સ્માર્ટી આઉટપુટ કેશ સાફ.');
